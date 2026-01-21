@@ -87,6 +87,7 @@ from src.config.settings import Settings
 from src.parsers.link_parser import OzonLinkParser
 from src.parsers.product_parser import OzonProductParser
 import logging
+import time
 
 
 def test_link_parser():
@@ -163,4 +164,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    for i in range(0, 100000):
+        print(f"{i}+1 проход")
+        main()
